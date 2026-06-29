@@ -1,0 +1,9 @@
+services:
+  healthcare-rag-api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      HRAG_ENVIRONMENT: docker
+      HRAG_INDEX_PATH: artifacts/faiss.index
+      HRAG_METADATA_PATH: artifacts/metadata.json
